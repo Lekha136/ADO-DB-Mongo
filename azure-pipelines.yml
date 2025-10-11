@@ -10,7 +10,7 @@ stages:
     - task: Kubernetes@1
       inputs:
         connectionType: 'Kubernetes Service Connection'
-        kubernetesServiceEndpoint: 'k8's connection'
+        kubernetesServiceEndpoint: 'k8s connection'
         azureResourceGroup: 'dev-rg'
         kubernetesCluster: 'prod-cluster'
         namespace: 'final-tier'
